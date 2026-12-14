@@ -1,0 +1,33 @@
+.nav{
+    background-color: azure;
+    border-left: 50px solid orangered;
+    border-right: 50px solid orangered;
+    width: 800px;
+}
+.nav h1{
+    color: orangered;
+    padding: 20px;
+    justify-content: center;
+    display: flex;
+}
+.courses{
+    background-color: orangered;
+    width: 500px;
+    box-shadow: 5px 5px 5px rgb(177, 177, 177);
+}
+.courses h1{
+    color: white;
+    background-color: orangered;
+    display: flex;
+    align-items: center;
+    padding-left: 7px;
+}
+.list{
+    background-color: azure;
+    height: 180px;
+}
+.list h4{
+    padding-left: 60px;
+    padding-top: 10px;
+    margin: 10px;
+}
